@@ -1,0 +1,24 @@
+{
+  "title": "RAINLY - Smart Parade Weather Predictor",
+  "duration_seconds": 30,
+  "resolution": "1920x1080",
+  "files": {
+    "narration_script": "RAINLY_narration_script.txt",
+    "subtitles": "RAINLY_subtitles.srt",
+    "pptx": "RAINLY_TeamCloudCoders_SpaceApps2025.pptx",
+    "scene_list": "RAINLY_scene_list.txt"
+  },
+  "voice": "Neutral AI narrator (use provided narration script)",
+  "music": "Cinematic ambient + soft tech fusion (suggested -18 dB under narration)",
+  "editors": [
+    "CapCut",
+    "Canva Video",
+    "DaVinci Resolve"
+  ],
+  "export": {
+    "format": "MP4",
+    "codec": "H.264",
+    "framerate": 30,
+    "bitrate": "8-12Mbps"
+  }
+}

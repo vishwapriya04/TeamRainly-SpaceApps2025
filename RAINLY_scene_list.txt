@@ -1,0 +1,19 @@
+Scene 1 (00:00-00:02)
+Visual: Title card - RAINLY: Smart Parade Weather Predictor. Team Cloud Coders | Vishwapriya & Suvithra. NASA-blue gradient with subtle Earth/cloud motion.
+Audio: Intro line. Neutral AI voice. Music fade-in (ambient).
+
+Scene 2 (00:02-00:05)
+Visual: Short clip of parade or crowd with umbrellas. Overlay problem text.
+Audio: Voice explains the problem. Light rain SFX.
+
+Scene 3 (00:05-00:10)
+Visual: RAINLY logo + Go/No-Go icon. Simple app mockup or animated icon.
+Audio: Voice introduces RAINLY. Music rises subtly.
+
+Scene 4 (00:10-00:20)
+Visual: Dashboard mockup - map with precipitation overlay; NASA GPM/MODIS screenshot on side; alert popup.
+Audio: Voice describes NASA data usage and AI. Keep music lower under narration.
+
+Scene 5 (00:20-00:30)
+Visual: Team photo or avatars; parade in sunshine; closing tagline and logo.
+Audio: Closing lines. Music swell then fade out.

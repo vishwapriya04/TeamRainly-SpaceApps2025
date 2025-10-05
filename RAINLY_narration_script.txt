@@ -1,0 +1,15 @@
+00:00:00,000 --> 00:00:02,000
+Hi, we're Team Cloud Coders — Vishwapriya and Suvithra!
+
+00:00:02,000 --> 00:00:05,000
+We chose the challenge 'Will It Rain on My Parade?' because sudden rain can disrupt events and put people at risk.
+
+00:00:05,000 --> 00:00:10,000
+Our solution, RAINLY, is your smart parade weather predictor — giving clear Go or No-Go guidance for outdoor events.
+
+00:00:10,000 --> 00:00:20,000
+RAINLY uses NASA’s GPM rainfall data, MODIS cloud imagery, and POWER weather APIs combined with AI to forecast rain at a hyper-local level. It shows real-time maps and alerts so organizers can plan safely and confidently.
+
+00:00:20,000 --> 00:00:30,000
+RAINLY helps communities celebrate safely, rain or shine — and in the future, we’ll add lightning alerts and global coverage. Because with NASA data and open science, every parade deserves clear skies!
+
